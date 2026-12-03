@@ -1,0 +1,20 @@
+{
+  "name": "orvix-pay-backend",
+  "version": "2.0.0",
+  "description": "ORVIX PAY payment gateway backend with single FAM provider connection and merchant wallets",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test famMail.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "firebase-admin": "^12.6.0",
+    "imapflow": "^1.0.11",
+    "mailparser": "^3.6.5"
+  }
+}
